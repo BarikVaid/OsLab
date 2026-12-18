@@ -1,0 +1,56 @@
+===== commands.txt =====
+
+PRACTICAL 13: SYSTEM PERFORMANCE AND BASIC NETWORKING
+
+A. System performance monitoring
+
+Display RAM and swap usage:
+free -h
+
+Display disk space:
+df -h
+
+Display the size of a directory:
+du -sh /home
+
+Monitor running processes and resource usage:
+top
+
+Press q to exit top.
+
+B. Basic networking
+
+1. ping
+
+Check connectivity:
+ping google.com
+
+Press Ctrl + C to stop.
+
+2. ip
+
+Display IP addresses:
+ip addr
+
+Display routing information:
+ip route
+
+3. traceroute
+
+Display the route taken by packets:
+traceroute google.com
+
+If traceroute is not installed:
+sudo apt update
+sudo apt install traceroute
+
+Summary:
+free       = Memory usage
+df         = Disk space
+du         = Directory size
+top        = Running processes and resource usage
+ping       = Network connectivity
+ip addr    = IP addresses
+ip route   = Routing information
+traceroute = Network path to destination
+

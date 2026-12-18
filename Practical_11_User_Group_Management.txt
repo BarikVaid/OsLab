@@ -1,0 +1,63 @@
+===== commands.txt =====
+
+PRACTICAL 11: USER AND GROUP MANAGEMENT
+
+Note: These commands require administrative permission. Use a test account/group in a lab environment.
+
+A. User management
+
+Create a user with a home directory:
+sudo useradd -m student1
+
+Set the user's password:
+sudo passwd student1
+
+Modify a username:
+sudo usermod -l newname student1
+
+Delete a user:
+sudo userdel student1
+
+B. Group management
+
+Create a group:
+sudo groupadd students
+
+Add a user to a group:
+sudo usermod -aG students student1
+
+Display a user's groups:
+groups student1
+
+Rename a group:
+sudo groupmod -n CSE students
+
+Delete a group:
+sudo groupdel CSE
+
+C. sudo
+
+sudo allows an authorised user to run commands with administrative privileges.
+
+Example:
+sudo useradd -m student2
+
+D. Practical example
+
+sudo groupadd CSE
+sudo useradd -m ali
+sudo useradd -m ahmad
+sudo passwd ali
+sudo passwd ahmad
+sudo usermod -aG CSE ali
+sudo usermod -aG CSE ahmad
+groups ali
+groups ahmad
+
+Important files:
+- /etc/passwd = User account information
+- /etc/group = Group information
+- /etc/shadow = Password information
+
+Be careful when deleting users or groups. Do not run these commands on important accounts.
+

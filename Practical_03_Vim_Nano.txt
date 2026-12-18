@@ -1,0 +1,43 @@
+===== commands.txt =====
+
+PRACTICAL 3: CREATING AND EDITING FILES USING VIM AND NANO
+
+A. Using Vim
+
+1. Create or open a file:
+   vim sample.txt
+
+2. Press i to enter insert mode.
+3. Type your text.
+4. Press Esc.
+5. Type :wq and press Enter to save and exit.
+6. Display the saved file:
+   cat sample.txt
+
+B. Using Nano
+
+1. Create or open a file:
+   nano sample2.txt
+
+2. Type your text.
+3. Press Ctrl + O, then Enter to save.
+4. Press Ctrl + X to exit.
+5. Display the saved file:
+   cat sample2.txt
+
+C. Check file permissions
+
+1. Display permissions:
+   ls -l sample.txt
+
+2. Remove write permission:
+   chmod a-w sample.txt
+
+3. Check permissions again:
+   ls -l sample.txt
+
+4. Try editing the file using Vim or Nano.
+
+Note: If you are the owner, you can restore write permission using:
+chmod u+w sample.txt
+

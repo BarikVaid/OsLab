@@ -1,0 +1,90 @@
+===== commands.txt =====
+
+PRACTICAL 8: PROCESS MANAGEMENT IN LINUX
+
+A. ps command
+
+Show processes in the current terminal:
+ps
+
+Show all processes:
+ps -ef
+
+Show detailed process information:
+ps aux
+
+Show processes of the current user:
+ps -u "$USER"
+
+Show a particular process (replace PID with its process ID):
+ps -p PID
+
+B. top command
+
+Start:
+top
+
+Useful keys inside top:
+P = Sort by CPU usage
+M = Sort by memory usage
+k = Send a signal to a process
+q = Quit
+
+C. kill command
+
+Start a background process:
+sleep 300 &
+
+Find its process ID:
+jobs -l
+
+Terminate it (replace PID with the actual process ID):
+kill PID
+
+Check whether it has terminated:
+ps -p PID
+
+Force termination only if necessary:
+kill -9 PID
+
+D. nice and renice
+
+Start a process with nice value 10:
+nice -n 10 sleep 300 &
+
+Check its nice value:
+ps -o pid,ni,cmd -C sleep
+
+Change the nice value of an existing process:
+renice 15 -p PID
+
+Nice value range:
+-20 = Highest priority
+  0 = Default priority
+ 19 = Lowest priority
+
+E. fg and bg
+
+1. Start a foreground process:
+   sleep 300
+
+2. Press Ctrl + Z to suspend it.
+
+3. View jobs:
+   jobs
+
+4. Continue it in the background:
+   bg
+
+5. Bring it to the foreground:
+   fg
+
+6. Stop it:
+   Press Ctrl + C
+
+If there are multiple jobs, use:
+bg %1
+fg %1
+
+Replace the job number as required.
+

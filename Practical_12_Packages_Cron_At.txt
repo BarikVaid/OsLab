@@ -1,0 +1,73 @@
+===== commands.txt =====
+
+PRACTICAL 12: PACKAGE MANAGEMENT AND TASK SCHEDULING
+
+A. APT
+
+Update package list:
+sudo apt update
+
+Upgrade installed software:
+sudo apt upgrade
+
+Install VLC:
+sudo apt install vlc
+
+Remove VLC:
+sudo apt remove vlc
+
+Remove VLC and its configuration files:
+sudo apt purge vlc
+
+B. DPKG
+
+Install a downloaded .deb package:
+sudo dpkg -i file.deb
+
+Remove a package:
+sudo dpkg -r package_name
+
+List installed packages:
+dpkg -l
+
+C. CRON
+
+Cron is used for recurring tasks.
+
+Open the crontab editor:
+crontab -e
+
+Cron format:
+Minute Hour Day Month Weekday Command
+
+Example: display a message every day at 9:30 AM:
+30 9 * * * echo "Good Morning"
+
+List scheduled tasks:
+crontab -l
+
+Remove the current user's crontab:
+crontab -r
+
+D. AT
+
+At is used for one-time tasks.
+
+Schedule a task:
+at 5:00 PM
+
+Type a command, for example:
+echo "One-time task"
+
+Press Ctrl + D to save.
+
+List pending tasks:
+atq
+
+Remove job number 2:
+atrm 2
+
+Note:
+The at command may need to be installed and its service started. On Ubuntu, you can install it using:
+sudo apt install at
+

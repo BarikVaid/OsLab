@@ -1,0 +1,40 @@
+===== commands.txt =====
+
+PRACTICAL 2: FILE PERMISSIONS USING chmod
+
+1. Create a file:
+   touch sample.txt
+
+2. Display file permissions:
+   ls -l sample.txt
+
+3. Give execute permission:
+   chmod +x sample.txt
+
+4. Set permissions to 775:
+   chmod 775 sample.txt
+
+5. Check the permissions again:
+   ls -l sample.txt
+
+Permission values:
+- Read = 4
+- Write = 2
+- Execute = 1
+
+Example:
+chmod 775 sample.txt
+
+This gives:
+- Owner: read, write and execute (7)
+- Group: read, write and execute (7)
+- Others: read and execute (5)
+
+To remove write permission for everyone:
+chmod a-w sample.txt
+
+Check the result:
+ls -l sample.txt
+
+Note: A text file does not need execute permission to be opened in an editor.
+

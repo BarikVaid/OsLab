@@ -1,0 +1,54 @@
+===== commands.txt =====
+
+PRACTICAL 1: BASIC LINUX COMMANDS
+
+1. Open the terminal.
+
+2. Display the manual of ls:
+   man ls
+
+3. Display the current directory:
+   pwd
+
+4. List files and folders:
+   ls
+
+5. Move to the home directory:
+   cd ~
+
+6. Move one directory back:
+   cd ..
+
+7. Create a directory:
+   mkdir myfolder
+
+8. Enter the directory:
+   cd myfolder
+
+9. Create a text file:
+   touch myfile.txt
+
+10. Write text into the file:
+    echo "This is my first Linux practical." > myfile.txt
+
+11. Display file contents:
+    cat myfile.txt
+
+12. List files with details:
+    ls -l
+
+13. Delete the file:
+    rm myfile.txt
+
+14. Return to the parent directory:
+    cd ..
+
+15. Remove the empty directory:
+    rmdir myfolder
+
+16. Clear the terminal:
+    clear
+
+17. Exit the terminal:
+    exit
+

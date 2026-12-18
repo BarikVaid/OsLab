@@ -1,0 +1,35 @@
+===== variables.sh =====
+
+#!/bin/bash
+
+# Variables
+name="Student"
+roll=1
+
+echo "Hello $name"
+echo "Roll Number: $roll"
+
+# Taking input
+echo "Enter your department:"
+read dept
+echo "Your department is $dept"
+
+read -p "Enter your city: " city
+echo "Your city is $city"
+
+# Command-line arguments
+echo "Script name: $0"
+echo "First argument: $1"
+echo "Second argument: $2"
+echo "Number of arguments: $#"
+echo "All arguments: $@"
+
+# Displaying details
+echo
+echo "Your Details:"
+echo "Name: $name"
+echo "Roll Number: $roll"
+echo "Department: $dept"
+echo "City: $city"
+echo "Arguments: $@"
+
